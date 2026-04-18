@@ -1,0 +1,10 @@
+﻿{
+  "Name": "IgnoreMousePlacement",
+  "Author": "Amethyst Oscuras",
+  "Version": "1.0.0",
+  "Description": "Modifies weapon usage to not ",
+  "UniqueID": "amethystoscuras.ignoremouseplacement",
+  "EntryDll": "IgnoreMousePlacement.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
